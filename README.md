@@ -1,4 +1,4 @@
- 👋 Hello, I'm Fawuzan Ismael
+         👋 Hello, I'm Fawuzan Ismael
 
 <h3 align="center">
   Statistics Student | Full-Stack Developer | Technology Enthusiast
@@ -28,7 +28,6 @@ I enjoy combining analytical thinking with programming to develop meaningful app
 
 «"Great software is built with creativity, logic, consistency, and continuous learning."»
 
----
 
 💻 Technology Stack & Skills
 
@@ -69,17 +68,17 @@ The curriculum covers everything from HTML fundamentals to advanced React, backe
 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/fawuzanismael-cloud/ecommerce-store">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fawuzanismael-cloud&repo=ecommerce-store&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/fawuzanismael-cloud/Fawi-ExitPrep">
+    <img src="https://github-readme-stats.vezz/api/pin/?username=fawuzanismael-cloud&repo=Fawi-ExitPrepe&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/fawuzanismael-cloud/personal-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fawuzanismael-cloud&repo=personal-portfolio&theme=tokyonight&hide_border=true" />
+    <img src="https://catalogm5-w3-eight.vercel.app//api/pin/?username=fawuzanismael-cloud&repo=personal-portfolio&theme=tokyonight&hide_border=true" />
   </a>
 </p><p align="center">
   <a href="https://github.com/fawuzanismael-cloud/statistics-analysis">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=fawuzanismael-cloud&repo=statistics-analysis&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/fawuzanismael-cloud/web-apps">
+  <a href="https://github.com/fawuzanismael-cloud/Fawi-ExitPrep">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=fawuzanismael-cloud&repo=web-apps&theme=tokyonight&hide_border=true" />
   </a>
 </p>
@@ -113,7 +112,6 @@ The curriculum covers everything from HTML fundamentals to advanced React, backe
 - Build a professional portfolio of real-world projects.
 
 ---
-
 🤝 Let's Connect
 
 <p align="center">

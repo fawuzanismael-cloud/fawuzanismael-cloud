@@ -1,4 +1,4 @@
-[17/12/2026 5:50 WD] Fawuzan Ismael: 👋 Hello, I'm Fawuzan Ismael
+ 👋 Hello, I'm Fawuzan Ismael
 
 <h3 align="center">
   Statistics Student | Full-Stack Developer | Technology Enthusiast
@@ -24,7 +24,7 @@ I enjoy combining analytical thinking with programming to develop meaningful app
 - ⚛️ Exploring modern frontend and backend technologies.
 - 🗄️ Interested in Database Design and Management.
 - 🚀 Building projects and improving my engineering skills.
-- 🌱 Following a structured 12-month software development curriculum.
+- 🌱 Following a structured software development curriculum.
 
 «"Great software is built with creativity, logic, consistency, and continuous learning."»
 
@@ -65,90 +65,6 @@ I enjoy combining analytical thinking with programming to develop meaningful app
 
 The curriculum covers everything from HTML fundamentals to advanced React, backend engineering, databases, Next.js, AI integration, DevOps, system design, and a final capstone project.
 
-Month 1 — HTML, CSS & Web Foundations
-
-- "W1 · HTML5, Semantic Structure & Git Basics" (https://www.shieradevelopers.com/lessons/month-1/week-1)
-- "W2 · CSS Fundamentals — Cascade, Selectors & Box Model" (https://www.shieradevelopers.com/lessons/month-1/week-2)
-- "W3 · Flexbox, Grid & Responsive Design" (https://www.shieradevelopers.com/lessons/month-1/week-3)
-- "W4 · Modern CSS & Tailwind Introduction" (https://www.shieradevelopers.com/lessons/month-1/week-4)
-
-Month 2 — JavaScript Deep Dive
-
-- "W1 · JS Syntax, Variables, Operators & Control Flow" (https://www.shieradevelopers.com/lessons/month-2/week-1)
-[17/12/2026 5:50 WD] Fawuzan Ismael: - "W2 · Functions, Scope, Closures & Array Methods" (https://www.shieradevelopers.com/lessons/month-2/week-2)
-- "W3 · DOM Manipulation, Events, Forms & localStorage" (https://www.shieradevelopers.com/lessons/month-2/week-3)
-- "W4 · Async JS — Promises, async/await, Fetch & ES Modules" (https://www.shieradevelopers.com/lessons/month-2/week-4)
-
-Month 3 — Git Mastery, TypeScript & Tooling
-
-- "W1 · Git Mastery — Branches, PRs, Conflicts & Rebase" (https://www.shieradevelopers.com/lessons/month-3/week-1)
-- "W2 · TypeScript Basics — Types, Interfaces & Inference" (https://www.shieradevelopers.com/lessons/month-3/week-2)
-- "W3 · TypeScript Advanced — Unions, Narrowing, Generics & Utility Types" (https://www.shieradevelopers.com/lessons/month-3/week-3)
-- "W4 · JavaScript Tooling — pnpm, Vite, ESLint & Prettier" (https://www.shieradevelopers.com/lessons/month-3/week-4)
-
-Month 4 — React Fundamentals
-
-- "W1 · React Fundamentals — JSX, Components & Props" (https://www.shieradevelopers.com/lessons/month-4/week-1)
-- "W2 · useState, Events, Controlled Forms, Lists & Keys" (https://www.shieradevelopers.com/lessons/month-4/week-2)
-- "W3 · useEffect, Data Fetching & Lifting State Up" (https://www.shieradevelopers.com/lessons/month-4/week-3)
-- "W4 · Context API & Custom Hooks" (https://www.shieradevelopers.com/lessons/month-4/week-4)
-
-Month 5 — Advanced React: Routing, Forms & Server State
-
-- "W1 · React Router — Routes, Params & Navigation" (https://www.shieradevelopers.com/lessons/month-5/week-1)
-- "W2 · Forms — React Hook Form & Zod Validation" (https://www.shieradevelopers.com/lessons/month-5/week-2)
-- "W3 · TanStack Query — Fetching, Caching & Mutations" (https://www.shieradevelopers.com/lessons/month-5/week-3)
-- "W4 · Suspense, Lazy Loading, Error Boundaries & Accessibility" (https://www.shieradevelopers.com/lessons/month-5/week-4)
-
-Month 6 — Node.js, Express & REST APIs
-
-- "W1 · Node.js Fundamentals — Modules, fs, npm & Environment" (https://www.shieradevelopers.com/lessons/month-6/week-1)
-- "W2 · HTTP Fundamentals & Express — Routes & Middleware" (https://www.shieradevelopers.com/lessons/month-6/week-2)
-- "W3 · REST API Design — CRUD, Status Codes & Validation" (https://www.shieradevelopers.com/lessons/month-6/week-3)
-- "W4 · Connect React Frontend to Express Backend" (https://www.shieradevelopers.com/lessons/month-6/week-4)
-
-Month 7 — Databases, Authentication & Career Module
-
-- "W1 · SQL Fundamentals with PostgreSQL" (https://www.shieradevelopers.com/lessons/month-7/week-1)
-- "W2 · Prisma ORM — Schema, Migrations & Relations" (https://www.shieradevelopers.com/lessons/month-7/week-2)
-- "W3 · JWT Authentication & Password Hashing" (https://www.shieradevelopers.com/lessons/month-7/week-3)
-- "W4 · Career Module — Resume, Portfolio & LinkedIn" (https://www.shieradevelopers.com/lessons/month-7/week-4)
-
-Month 8 — Next.js Frontend: App Router
-
-- "W1 · Next.js App Router — Routing & Layouts" (https://www.shieradevelopers.com/lessons/month-8/week-1)
-- "W2 · Server Components vs Client Components" (https://www.shieradevelopers.com/lessons/month-8/week-2)
-- "W3 · Data Fetching, Dynamic Routes & SEO" (https://www.shieradevelopers.com/lessons/month-8/week-3)
-- "W4 · Deploying Next.js to Vercel — Full Walkthrough" (https://www.shieradevelopers.com/lessons/month-8/week-4)
-
-Month 9 — Next.js Full-Stack: Server Actions, Caching & Auth
-
-- "W1 · Server Actions & Route Handlers" (https://www.shieradevelopers.com/lessons/month-9/week-1)
-- "W2 · Caching & Revalidation" (https://www.shieradevelopers.com/lessons/month-9/week-2)
-- "W3 · Prisma in Next.js & Auth.js (NextAuth)" (https://www.shieradevelopers.com/lessons/month-9/week-3)
-- "W4 · Complete Next.js Full-Stack App" (https://www.shieradevelopers.com/lessons/month-9/week-4)
-
-Month 10 — Testing, DevOps & Data Structures and Algorithms
-[17/12/2026 5:50 WD] Fawuzan Ismael: - "W1 · Unit Testing with Vitest & React Testing Library" (https://www.shieradevelopers.com/lessons/month-10/week-1)
-- "W2 · End-to-End Testing with Playwright" (https://www.shieradevelopers.com/lessons/month-10/week-2)
-- "W3 · Docker & GitHub Actions CI/CD" (https://www.shieradevelopers.com/lessons/month-10/week-3)
-- "W4 · DSA — Arrays, Strings, Hash Maps & Two Pointers" (https://www.shieradevelopers.com/lessons/month-10/week-4)
-
-Month 11 — AI Integration, Performance & DSA
-
-- "W1 · AI APIs — Anthropic / OpenAI SDK" (https://www.shieradevelopers.com/lessons/month-11/week-1)
-- "W2 · Vercel AI SDK — Streaming, Tool Use & Structured Outputs" (https://www.shieradevelopers.com/lessons/month-11/week-2)
-- "W3 · Next.js Performance — Cache Components, Streaming & Web Vitals" (https://www.shieradevelopers.com/lessons/month-11/week-3)
-- "W4 · DSA — Trees, BFS/DFS & Recursion" (https://www.shieradevelopers.com/lessons/month-11/week-4)
-
-Month 12 — Capstone, Interview Preparation & Demo Day
-
-- "W1 · Capstone Scoping & System Design" (https://www.shieradevelopers.com/lessons/month-12/week-1)
-- "W2 · Capstone Build & Behavioral STAR Preparation" (https://www.shieradevelopers.com/lessons/month-12/week-2)
-- "W3 · Mock Interviews & Capstone Polish" (https://www.shieradevelopers.com/lessons/month-12/week-3)
-- "W4 · Demo Day & 30-Day..." (https://www.shieradevelopers.com/lessons/month-12/week-4)
-
----
 
 🚀 Featured Projects
 
@@ -166,7 +82,7 @@ Month 12 — Capstone, Interview Preparation & Demo Day
   <a href="https://github.com/fawuzanismael-cloud/web-apps">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=fawuzanismael-cloud&repo=web-apps&theme=tokyonight&hide_border=true" />
   </a>
-</p>These are suggested project names. Replace them with your actual repository names when available.
+</p>
 
 ---
 
